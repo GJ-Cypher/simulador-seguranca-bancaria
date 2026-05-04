@@ -114,7 +114,7 @@ Simula o processo usado por Apple Pay e Google Pay:
 ### 4. Hashing Seguro
 Mostra por que bancos NUNCA armazenam CVV em texto puro:
 - Comparação: texto puro vs SHA-256 vs PBKDF2
-- **100.000 iterações** de PBKDF2-HMAC-SHA256
+- **100.000 interações** de PBKDF2-HMAC-SHA256
 - Salt aleatório de 128 bits
 - Proteção contra timing attacks
 
